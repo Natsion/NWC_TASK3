@@ -1,0 +1,10 @@
+fastapi>=0.115,<0.130
+uvicorn>=0.32,<0.41
+python-multipart>=0.0.22,<0.1
+pandas>=2.2,<3
+pydantic>=2.10,<3
+SQLAlchemy>=2.0.36,<2.1
+rapidfuzz>=3.11,<4
+openai>=1.76,<3
+httpx>=0.28,<0.29
+pytest>=8.3,<10

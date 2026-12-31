@@ -1,0 +1,136 @@
+@media (min-width: 1141px) {
+  .shell .metric-grid {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 11px;
+  }
+  .shell .metric-grid .stat {
+    padding: 15px 13px;
+  }
+}
+@media (min-width: 651px) and (max-width: 1140px) {
+  .shell .metric-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .shell .metric-grid .stat:last-of-type {
+    grid-column: span 2;
+  }
+}
+@media (max-width: 650px) {
+  .shell .metric-grid .stat:last-of-type {
+    grid-column: span 2;
+  }
+}
+.shell .change-stat .stat-top > svg {
+  opacity: 1;
+  color: var(--indigo);
+}
+.changes > p {
+  margin: 6px 0 14px;
+  font-size: 13px;
+}
+.field-filters,
+.change-tools {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.field-filters button {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  background: #f4f6fa;
+  color: #48556f;
+  border: 1px solid transparent;
+}
+.field-filters b {
+  margin-left: 4px;
+}
+.field-filters button:hover,
+.field-filters button[aria-pressed='true'] {
+  color: #4641d0;
+  border-color: #cccaf8;
+  background: #edecff;
+}
+.change-tools {
+  justify-content: space-between;
+  margin: 14px 0;
+  font-size: 12px;
+}
+.change-tools input {
+  width: 315px;
+}
+.changes table {
+  min-width: 740px;
+  table-layout: fixed;
+}
+.changes td,
+.changes th {
+  padding: 10px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.changes th:first-child {
+  width: 22%;
+}
+.changes th:nth-child(2) {
+  width: 14%;
+}
+.changes th:last-child {
+  width: 26%;
+}
+.changes td:first-child a {
+  color: var(--indigo);
+  font-weight: 550;
+}
+.changes small {
+  display: block;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.changes td:nth-child(4) {
+  color: #10734c;
+  background: #f3fbf8;
+  font-weight: 550;
+}
+.changes td:last-child {
+  color: #61708a;
+  font-size: 12px;
+}
+.change-value {
+  white-space: pre-wrap;
+}
+@media (max-width: 650px) {
+  .changes table,
+  .changes tbody,
+  .changes td {
+    display: block;
+    min-width: 0;
+  }
+  .changes thead {
+    display: none;
+  }
+  .changes tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid var(--line);
+    padding: 9px 0;
+  }
+  .changes td {
+    padding: 6px;
+    border: 0;
+  }
+  .changes td:nth-child(3):before,
+  .changes td:nth-child(4):before {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+    content: 'Before';
+  }
+  .changes td:nth-child(4):before {
+    content: 'After';
+  }
+  .changes td:last-child {
+    grid-column: span 2;
+  }
+}
